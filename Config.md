@@ -2,7 +2,7 @@
 ### **`Prefix`**
 > The prefix used by SafeTrade
 
-**Default:** &b[&3SafeTrade&b] &r  
+**Default:** &9&lSafeTrade &7&l>> &r 
 ***
 ### **`ShowEggStats`**
 > Shows the stats of eggs in the trade GUI
