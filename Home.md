@@ -1,7 +1,5 @@
 # SafeTrade
-SafeTrade's primary purpose is to reduce the risk associated with trading your Pokemon, items, or money with randoms over the internet without sacrificing convenience.
-
-There are currently two features that players can take advantage of that are independent of each-other.
+SafeTrade's primary purpose is to reduce the risk associated with trading your Pokemon, Items, and Money with randoms over the internet without sacrificing convenience.
 
 ## SafeTrading
 The culmination of years of experience in both scamming and being scammed, beautifully come together to create this absolute **unit** of a feature. Never has trading been so simple, yet so elegant.  
