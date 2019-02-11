@@ -1,3 +1,3 @@
-Each trade has it's own chat that is separate of the server's global chat and can be used to communicate about the trade.
+Each trade has it's own chat that can be used to communicate about the trade. To use this, simply chat like normal in the chat box. The only person that will see your messages is the other person you are trading with, you will also continue to be able to see everyone else's chat.
 
-Currently this chat is non-optional. But don't worry, once the trade has finished you will be able to chat to other players like normal.
+Currently this chat is non-optional and may change in the future. But don't worry, once the trade has finished you will be able to chat to other players like normal.
