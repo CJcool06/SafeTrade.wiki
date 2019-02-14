@@ -2,7 +2,8 @@ Here I'll be walking you through how to do a simple trade.
 
 1. Request a trade with `/safetrade <player>` and wait for the accept
 
-2. Look for the side with your player head, that is your trading side.
+![](https://imgur.com/a/w2U6OR0)
+2. This is the main menu. Look for the side with your player head, that is your trading side.
 
 ### Trading Items
 Open the Items chest and put in the Items you wish to trade as you would a regular Minecraft chest.
