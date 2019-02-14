@@ -5,7 +5,7 @@ Here I'll be walking you through how to do a simple trade.
 2. Look for the side with your player head, that is your trading side.
 
 ### Trading Items
-Open the Items chest and simply put in the Items you wish to trade as you would a regular Minecraft chest.
+Open the Items chest and put in the Items you wish to trade as you would a regular Minecraft chest.
 
 ### Trading Pokemon
 Open the Pokemon chest. It's empty. If you wish to trade your Pokemon, click the PC button at the bottom. This will open up a GUI that has your Party pokemon on the left, and your PC pokemon on the right. To traverse through your PC, click the page buttons at the bottom.
