@@ -1,5 +1,3 @@
-## How to trade
-
 1. Request a trade with `/safetrade <player>` and wait for the accept
 
 2. Look for the side with your player head, that is your trading side.
