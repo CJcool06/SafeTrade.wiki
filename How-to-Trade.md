@@ -2,8 +2,10 @@ Here I'll be walking you through how to do a simple trade.
 
 1. Request a trade with `/safetrade <player>` and wait for the accept
 
-![](https://imgur.com/a/w2U6OR0)
-2. This is the main menu. Look for the side with your player head, that is your trading side.
+2. The trade menu should have opened. Look for the side with your player head, that is your trading side.
+- Notice that each side has glass panes that indicate if that player is ready for the trade to execute or not.
+- You can pause the trade by clicking escape or the pause button. Orange panes indicate a player is no longer in the trade.
+- Clicking the exit button will cancel the trade and return all Items, Pokemon, and Money to the original owner.
 
 ### Trading Items
 Open the Items chest and put in the Items you wish to trade as you would a regular Minecraft chest.
