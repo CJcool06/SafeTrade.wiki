@@ -4,6 +4,7 @@ For an easy permissions setup, you can use the respected command's package permi
 > safetrade.common.*
 
 * `/safetrade <player>`
+* `/safetrade open`
 
 ### Admin
 > safetrade.admin.*
@@ -20,6 +21,11 @@ For an easy permissions setup, you can use the respected command's package permi
 > safetrade.common.trade
 
 Request a trade with the target player.
+
+### `/safetrade open`
+> safetrade.common.open
+
+Opens your paused trade.
 
 ## Admin
 ### `/safetrade end <player>`
