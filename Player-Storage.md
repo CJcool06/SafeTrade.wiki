@@ -1,8 +1,10 @@
-Each player has a PlayerStorage that holds their Pokemon and Items just in-case something goes wrong when a SafeTrade executes (eg. player disconnects as the trade goes through).
+Each player has a PlayerStorage that holds their Pokemon, Items and Money just in-case something goes wrong when a SafeTrade executes (eg. player disconnects as the trade goes through).
 
-To get your Items and Pokemon out of your storage:
-1. Ensure there is adequate space in your Inventory and PC
-2. Reconnect to the server
-3. Your Items will be in your Inventory and your Pokemon will be in your Party or PC
+To get your stuff out of your storage:
+1. Open your storage /safetrade storage
+2. Traverse your storage and click the what you'd like to redeem
+3. Your Items will be in your Inventory, your Pokemon will be in your Party or PC, and your Money will be in your account
 
-SafeTrade will send you a notice about what was given to you and if there are still things in your storage.
+SafeTrade will send you a notice about what was given to you.
+
+If you have auto-give turned on, SafeTrade will give you your things automatically when it can.
