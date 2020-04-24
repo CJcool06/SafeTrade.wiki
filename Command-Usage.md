@@ -5,12 +5,14 @@ For an easy permissions setup, you can use the respected command's package permi
 
 * `/safetrade <player>`
 * `/safetrade open`
+* `/safetrade storage`
 
 ### Admin
 > safetrade.admin.*
 
 * `/safetrade end <player>`
 * `/safetrade view <player>`
+* `/safetrade storage <player>`
 * `/safetrade storage <user> <add | clear | list>`
 * `/safetrade logs <user> [other user]`
 * `/safetrade reload`
