@@ -12,8 +12,7 @@ For an easy permissions setup, you can use the respected command's package permi
 
 * `/safetrade end <player>`
 * `/safetrade view <player>`
-* `/safetrade storage <player>`
-* `/safetrade storage <user> <add | clear | list>`
+* `/safetrade storage <user> [clear]`
 * `/safetrade logs <user> [other user]`
 * `/safetrade reload`
 
@@ -29,6 +28,11 @@ Request a trade with the target player.
 
 Opens your paused trade.
 
+### `/safetrade storage`
+> safetrade.common.storage
+
+Opens your storage.
+
 ## Admin
 ### `/safetrade end <player>`
 > safetrade.admin.end
@@ -39,11 +43,10 @@ Forcefully end a player's trade without it executing.
 
 View another player's SafeTrade.  
 **You are not able to manipulate anything**
-### `/safetrade storage <user> <add | clear | list>`
+### `/safetrade storage <user> [clear]`
 > safetrade.admin.storage
 
-Manipulate an online or offline player's storage.  
-**Currently doesn't support the adding of Pokemon or Commands**
+Manipulate a player's storage.
 ### `/safetrade logs <user> [other user]`
 > safetrade.admin.logs
 
